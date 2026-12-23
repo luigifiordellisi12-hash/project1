@@ -17,7 +17,6 @@ maths_notes = [
 
 with open("science-notes.txt", "w") as f:
     f.writelines(science_notes)
-
 with open("maths-notes.txt", "w") as f:
     f.writelines(maths_notes)
 
